@@ -1,0 +1,17 @@
+* text=auto
+
+# Единые LF для скриптов и файлов, попадающих в Docker-образ
+*.sh text eol=lf
+*.py text eol=lf
+Dockerfile text eol=lf
+docker-compose.yml text eol=lf
+*.yml text eol=lf
+*.ts text eol=lf
+*.tsx text eol=lf
+*.css text eol=lf
+*.json text eol=lf
+*.md text eol=lf
+*.ini text eol=lf
+
+# PowerShell-скрипты — CRLF (Windows PowerShell 5.1)
+*.ps1 text eol=crlf
